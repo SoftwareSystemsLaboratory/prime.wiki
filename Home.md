@@ -67,7 +67,7 @@ Projects that are related to the `ssl-metrics` project are titled as `ssl-metric
 
 Continue to read this wiki!
 
-### Where can you find out more about the `ssl-metrics` maintainers
+### Where can you find out more about the `ssl-metrics` maintainers?
 
 At [our website](https://ssl.cs.luc.edu/).
 
