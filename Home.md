@@ -36,50 +36,71 @@ As the first step in our larger exploratory project to study in-process quality 
 
 The Metrics Dashboard focuses on metrics indicative of team progress and project health instead of privileging individual metrics, e.g. number of commits, etc. The Metrics Dashboard allows the user to submit the URL of a hosted repository for batch analysis, whose results are then cached. Upon completion, the user can interactively study various metrics over time (at varying granularity), numerically, and visually. The initial version of the system is up and running as a public cloud service (SaaS) and supports project size (KLOC), defect density, defect spoilage, and productivity. While our system is by no means the first to support software metrics, we believe it may be one of the first community-focused extensible resources that can be used by any hosted project.
 
-### What are the expected gains of using this project?
+### What do we expect to achieve through this project?
 
-### What are we trying to explore through this project?
+We hope that by creating the `ssl-metrics` project that we are able to provide tools to developers and project managers to better understand underlying metrics and development patterns in their projects.
 
-### What are the alternatives to this project?
+We also hope that by exploring software engineering metrics longitudily, that we can provide researchers with the tools to objectively quantify the growth or decay of a project from its conception to the current day.
 
-### What makes us different then the alternatives?
+<!-- 
+### What are the alternatives?
 
+#### What sets us apart from the alternatives?
+-->
 ---
 
 ## Where
 
-### Where is the Software Systems Laboratory
+### Where is the Software Systems Laboratory?
 
-### Where can you find the source code for the `ssl-metrics` project
+Physically, the Software Systems Laboratory (SSL) is located at Loyola University Chicago.
 
-### Where can you find out more about the `ssl-metrics` project
+Digitally, you can find SSL on [our GitHub](https://github.com/SoftwareSystemsLaboratory) or at [our website](https://ssl.cs.luc.edu/).
+
+### Where can you find the source code for the `ssl-metrics` project?
+
+All source code is stored on [our GitHub](https://github.com/SoftwareSystemsLaboratory).
+
+Projects that are related to the `ssl-metrics` project are titled as `ssl-metrics-*`.
+
+### Where can you find out more about the `ssl-metrics` project?
+
+Continue to read this wiki!
 
 ### Where can you find out more about the `ssl-metrics` maintainers
+
+At [our website](https://ssl.cs.luc.edu/).
 
 ---
 
 ## When
 
-### When was this project concevied
+### When was this project concevied?
+
+This project was first concevied in August of 2016 in the paper [Metrics Dashboard Services: A Framework for Analyzing Free/Open Source Team Repositories](https://ecommons.luc.edu/cgi/viewcontent.cgi?article=1118&context=cs_facpubs).
 
 ---
 
+<!--
 ## Why
 
-### Why was this project developed
+### Why should the software engineering metrics research community care?
 
-### Why should the end users care
-
-### Why should the software engineering metrics research community care
-
----
+--- 
+-->
 
 ## How
 
 ### How to contribute
 
+Please file issue and pull requests to their respective modules.
+
+### How to run the project
+
+Please see the [README.md](https://github.com/SoftwareSystemsLaboratory/ssl-metrics/blob/main/README.md) of this project for more information as well as where to read about the specifics of each module in this project.
+
+<!--
 ### How to contact SSL
 
 ### How to propose ideas or metrics to further the development of this project
-
-### How to run the project
+-->
